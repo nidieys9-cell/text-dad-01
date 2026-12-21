@@ -41,7 +41,7 @@ def _check_shape(text: str) -> None:
     if text != text.strip():
         raise ValueError("entry has leading or trailing whitespace")
     if "\n" in text or "\r" in text:
-        raise ValueError("entry must be a single line")
+        raise ValueError("entry must be a single line (no newline or carriage return)")
 
 
 def _check_characters(text: str) -> None:
